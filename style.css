@@ -672,6 +672,35 @@ h3 {
     transition: transform 0.5s ease;
 }
 
+.res-photo-card > img.event-poster-image {
+    aspect-ratio: auto;
+    object-fit: contain;
+}
+
+.event-photo-grid .event-poster-image {
+    height: 390px;
+    background: var(--bg);
+}
+
+.res-photo-caption {
+    padding: 8px 10px 10px;
+    min-height: 76px;
+}
+
+.res-photo-caption h4 {
+    font-size: 0.82rem;
+    margin: 0 0 3px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    color: var(--gold-deep);
+}
+
+.res-photo-caption p {
+    font-size: 0.72rem;
+    color: var(--text-gray);
+    margin: 0;
+}
+
 .res-photo-card > img[src$="taylor-university-02.jpeg"] { object-position: center 18%; }
 .res-photo-card > img[src$="taylor-university-03.jpeg"] { object-position: center 18%; }
 .res-photo-card > img[src$="taylor-university-04.jpeg"] { object-position: center 30%; }
